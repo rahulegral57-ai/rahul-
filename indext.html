@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rahul Tech Website</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: white;
+    }
+
+    header {
+      min-height: 100vh;
+      background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.8)),
+        url("https://images.unsplash.com/photo-1498050108023-c5249f4df085") center/cover;
+      display: flex;
+      flex-direction: column;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 8%;
+      background: rgba(0,0,0,.4);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #38bdf8;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 30px;
+      list-style: none;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    .hero {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      padding: 0 8%;
+    }
+
+    .hero h1 {
+      font-size: 60px;
+      margin-bottom: 20px;
+    }
+
+    .hero span {
+      color: #38bdf8;
+    }
+
+    .hero p {
+      font-size: 20px;
+      max-width: 600px;
+      line-height: 1.6;
+      color: #cbd5e1;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 30px;
+      background: #38bdf8;
+      color: #020617;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 80px 8%;
+    }
+
+    .title {
+      text-align: center;
+      font-size: 40px;
+      margin-bottom: 50px;
+      color: #38bdf8;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 30px;
+      border-radius: 20px;
+      transition: .3s;
+      box-shadow: 0 10px 30px rgba(0,0,0,.3);
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      background: #334155;
+    }
+
+    .card h3 {
+      margin-bottom: 15px;
+      color: #38bdf8;
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about img {
+      width: 100%;
+      border-radius: 20px;
+    }
+
+    .about p {
+      line-height: 1.8;
+      color: #cbd5e1;
+    }
+
+    form {
+      max-width: 600px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    input, textarea {
+      padding: 15px;
+      border: none;
+      border-radius: 10px;
+      outline: none;
+      font-size: 16px;
+    }
+
+    button {
+      padding: 15px;
+      border: none;
+      border-radius: 30px;
+      background: #38bdf8;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #020617;
+      color: #94a3b8;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 40px;
+      }
+
+      nav ul {
+        display: none;
+      }
+
+      .about {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">RahulWeb</div>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero">
+      <div>
+        <h1>Build Modern <span>Websites</span></h1>
+        <p>
+          Professional advanced website with clean design, responsive layout,
+          animation effects, service section, about section and contact form.
+        </p>
+        <a href="#contact" class="btn">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="services">
+    <h2 class="title">Our Services</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Web Design</h3>
+        <p>Modern and responsive website design for business and personal use.</p>
+      </div>
+
+      <div class="card">
+        <h3>Development</h3>
+        <p>Fast, secure and professional frontend website development.</p>
+      </div>
+
+      <div class="card">
+        <h3>SEO</h3>
+        <p>Optimized website structure to help your site rank better online.</p>
+      </div>
+
+      <div class="card">
+        <h3>Hosting</h3>
+        <p>Deploy your website on GitHub, Netlify, Vercel or AWS server.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="title">About Us</h2>
+
+    <div class="about">
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" />
+
+      <p>
+        We create high quality websites using modern web technologies.
+        This website is built with HTML, CSS and JavaScript style structure.
+        You can upload it to GitHub and deploy it on AWS Apache server.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="title">Contact Us</h2>
+
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea rows="6" placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2026 RahulWeb. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
+
